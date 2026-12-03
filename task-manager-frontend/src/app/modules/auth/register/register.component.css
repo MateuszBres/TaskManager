@@ -1,0 +1,10 @@
+.register-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+
+h2 {
+    text-align: center;
+}

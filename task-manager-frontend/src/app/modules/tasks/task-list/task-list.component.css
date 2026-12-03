@@ -1,0 +1,77 @@
+h2{
+    text-align: center;
+}
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+}
+
+table{
+  table-layout: fixed;
+  width: 100%;
+}
+
+.mat-column-title{
+  width: 25%;
+}
+
+.mat-column-description{
+  width: 35%;
+}
+
+.description-cell{
+  display: block;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mat-column-status{
+  width: 150px;
+}
+
+.mat-column-dueDate{
+  width: 150px;
+}
+
+.mat-column-actions{
+  width: 100px;
+}
+
+.mat-column-edit{
+  width: 100px;
+}
+
+.hide {
+  display: none;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-todo {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+.status-in_progress {
+  background-color: #fff3e0;
+  color: #e65100;
+}
+
+.status-done {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
