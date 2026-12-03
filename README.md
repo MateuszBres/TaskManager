@@ -1,6 +1,5 @@
 
 ## Application Preview
-### Login
 
 ### Register
 ![Register](screenshots/Rejestracja.png)
